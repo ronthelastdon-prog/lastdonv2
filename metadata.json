@@ -1,0 +1,6 @@
+{
+  "name": "Deriv Synthetics Live Surveillance",
+  "description": "Real-time surveillance system tracking 13 Deriv Synthetic Volatility Indices with H1 session candles and ICT-style market structure tagging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

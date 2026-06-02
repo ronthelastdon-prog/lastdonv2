@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Syncopate:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Syncopate", sans-serif;
+  
+  /* Custom highly polished theme values for Crimson Red accents */
+  --color-crimson-50: #fff1f2;
+  --color-crimson-100: #ffe4e6;
+  --color-crimson-200: #fecdd3;
+  --color-crimson-300: #fda4af;
+  --color-crimson-400: #fb7185;
+  --color-crimson-500: #e11d48;
+  --color-crimson-600: #be123c;
+  --color-crimson-700: #9f1239;
+  --color-crimson-800: #881337;
+  --color-crimson-900: #4c0519;
+  --color-crimson-950: #27000b;
+}
+
+/* Custom minimal scrollbar to match our sleek, professional surveillance theme */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020203;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e1114; /* Crimson tinted dark thumb */
+  border: 1px solid #4c0519;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7a0822;
+}
+
+body {
+  scrollbar-width: thin;
+  scrollbar-color: #4c0519 #020203;
+  font-family: var(--font-sans);
+  background-color: #050506;
+}
